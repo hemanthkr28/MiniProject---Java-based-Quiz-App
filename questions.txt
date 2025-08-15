@@ -1,0 +1,69 @@
+Which programming language is platform-independent?
+A) C
+B) Java
+C) Assembly
+D) Pascal
+B
+
+Which keyword is used to inherit a class in Java?
+A) extends
+B) implements
+C) inherit
+D) super
+A
+
+Which collection class allows duplicate elements in Java?
+A) HashSet
+B) TreeSet
+C) ArrayList
+D) None
+C
+
+Which of these is not a Java feature?
+A) Object-oriented
+B) Portable
+C) Use of pointers
+D) Secure
+C
+
+Which method is the entry point of a Java program?
+A) start()
+B) main()
+C) run()
+D) init()
+B
+
+Which package contains the Scanner class?
+A) java.io
+B) java.util
+C) java.lang
+D) java.net
+B
+
+What is the default value of a boolean in Java?
+A) true
+B) false
+C) null
+D) 0
+B
+
+Which keyword is used to define a constant in Java?
+A) const
+B) static
+C) final
+D) constant
+C
+
+Which data type is used to store decimal values in Java?
+A) int
+B) float
+C) char
+D) boolean
+B
+
+Which of the following is not a Java access modifier?
+A) public
+B) private
+C) protected
+D) internal
+D
